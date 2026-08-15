@@ -3,7 +3,8 @@ import Link from "next/link";
 const Navbar = () => {
   return (
     <>
-      <nav className="navbar navbar-expand-lg navbar-light bg-light">
+      <h1>This is Navbar</h1>
+      {/* <nav className="navbar navbar-expand-lg navbar-light bg-light">
         <div className="container-fluid">
           <Link href={`/`}>
             <a className="navbar-brand" href="#">
@@ -48,7 +49,7 @@ const Navbar = () => {
             </ul>
           </div>
         </div>
-      </nav>
+      </nav> */}
     </>
   );
 };

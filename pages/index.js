@@ -46,8 +46,8 @@ export default function Home(props) {
               <td>{x.completed ? "Completed" : "Not Completed"}</td>
               <td>
                 <button
-                  type="button"
-                  className="btn btn-outline-info btn-sm"
+                  // type="button"
+                  className="rounded-full outline outline-offset-2 outline-blue-500"
                 >
                   <Link href={`/details/${x.id}`}>Details</Link>
                 </button>
